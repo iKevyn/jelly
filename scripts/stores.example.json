@@ -1,0 +1,9 @@
+[
+  {"id":"acme","name":"Acme Beauty","platform":"shopify","domain":"acme.example","color":"#ffc4e1",
+   "hide":"#chat-widget { visibility: hidden !important }",
+   "elements":[
+    ["popup-boas-vindas","Pop-up de boas-vindas","popup","Todas as páginas, após alguns segundos","/","#promo-popup"],
+    ["upsell-carrinho","Oferta pós-carrinho","upsell","Ao adicionar ao carrinho","/products/serum","#cart-upsell"],
+    ["compra-fixa","Compra fixa no rodapé","cta","Página de produto, ao rolar","/products/serum",".sticky-buy"]
+   ]}
+]

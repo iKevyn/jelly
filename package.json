@@ -1,0 +1,33 @@
+{
+  "name": "jelly",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup": "node --env-file-if-exists=.env.local scripts/setup.mjs",
+    "shots": "node --env-file-if-exists=.env.local scripts/shots.mjs",
+    "publicar": "node --env-file=.env.prod scripts/publicar.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.0",
+    "@opennextjs/cloudflare": "1.20.15",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.17",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright-core": "^1.49.1",
+    "typescript": "^5",
+    "wrangler": "4.163.0"
+  }
+}
